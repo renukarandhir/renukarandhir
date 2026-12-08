@@ -29,8 +29,8 @@ I enjoy exploring Machine Learning, Deep Learning, Generative AI, and Large Lang
 Aspiring to become an AI Engineer and contribute to building innovative, scalable, and impactful AI solutions.
 
 ### 📫 Let's Connect
-- **LinkedIn:** [Add your LinkedIn URL]
-- **GitHub:** [Add your GitHub URL]
+- **LinkedIn:** [https://github.com/renukarandhir/]
+- **GitHub:** [https://www.linkedin.com/in/renuka-randhir/]
 
 ---
 

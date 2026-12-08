@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi, I'm Renuka Randhir 👋
 
-<!--
-**renukarandhir/renukarandhir** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring AI Engineer | Python Developer | Generative AI Enthusiast
 
-Here are some ideas to get you started:
+I'm an Artificial Intelligence and Data Science Engineering graduate passionate about building intelligent applications and solving real-world problems using AI and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring Machine Learning, Deep Learning, Generative AI, and Large Language Models (LLMs). Currently, I'm strengthening my skills in AI Engineering, LLM applications, and Agentic AI by building hands-on projects.
+
+### 💻 Technical Skills
+- **Programming:** Python, SQL
+- **AI & Machine Learning:** Machine Learning, Deep Learning, NLP
+- **Generative AI:** LLMs, Prompt Engineering, Embeddings, Semantic Search, FAISS
+- **Data Analysis:** NumPy, Pandas, Power BI, Excel
+- **Tools:** Git, GitHub, VS Code, Google Colab
+
+### 🚀 Currently Working On
+- Building LLM-powered applications.
+- Exploring Semantic Caching and Vector Search.
+- Learning RAG (Retrieval-Augmented Generation) and AI Agents.
+- Developing practical AI projects.
+
+### 📌 Featured Projects
+- **Semantic Cache for LLM Applications** – Reducing redundant LLM API calls using embeddings, FAISS, and SQLite.
+- **Real-Time Virtual Try-On** – AI-powered virtual fashion try-on using Computer Vision and MediaPipe.
+- **NutriVision** – AI-based nutrition and food analysis project.
+- **Blinkit Sales Dashboard** – Interactive business insights using Power BI.
+
+### 🎯 Career Goal
+Aspiring to become an AI Engineer and contribute to building innovative, scalable, and impactful AI solutions.
+
+### 📫 Let's Connect
+- **LinkedIn:** [Add your LinkedIn URL]
+- **GitHub:** [Add your GitHub URL]
+
+---
+
+*Always learning, building, and exploring the possibilities of AI.*

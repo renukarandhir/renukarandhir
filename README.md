@@ -35,3 +35,11 @@ Aspiring to become an AI Engineer and contribute to building innovative, scalabl
 ---
 
 *Always learning, building, and exploring the possibilities of AI.*
+
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=renukarandhir&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=renukarandhir&layout=compact&theme=tokyonight)
+
